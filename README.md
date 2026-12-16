@@ -23,5 +23,5 @@ For the full set of principles, see [how people stay in charge](docs/how-people-
 
 ## Contact
 
-- Web: [scaled-thinking.com](https://scaled-thinking.com)
-- Email: contact@scaled-thinking.com
+- Web: [fabian-juenemann.com](https://fabian-juenemann.com) · [scaled-thinking.com](https://scaled-thinking.com)
+- Email: contact@fabian-juenemann.com
