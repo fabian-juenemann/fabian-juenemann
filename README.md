@@ -10,7 +10,7 @@ An independent screening of 7.075 TB of ESA Gaia DR4 bulk epoch photometry turne
 
 [Launch live 3D documentary](https://fabian-juenemann.github.io/when-stars-grow-dark/) · [Watch 7-minute video (YouTube)](https://www.youtube.com/watch?v=ux_3wsRlPhg) · [Source repo](https://github.com/fabian-juenemann/when-stars-grow-dark) · [Dataset release v1.0.0 (11 files, 1.04 GiB)](https://github.com/fabian-juenemann/gaia-dr4-dip-candidates/releases/tag/v1.0.0)
 
-*Code: Apache-2.0. Derived catalogue files and frozen weights: CC BY-NC 4.0. Gaia source data: ESA/Gaia/DPAC (CC BY-NC 3.0 IGO). Reserved Zenodo DOI: `10.5281/zenodo.25324447` (publication pending).*
+*Code: Apache-2.0. Derived catalogue files and frozen weights: CC BY-NC 4.0. Gaia source data: ESA/Gaia/DPAC (CC BY-NC 3.0 IGO). Zenodo DOI: [`10.5281/zenodo.25324447`](https://doi.org/10.5281/zenodo.25324447).*
 
 ### Under the hood
 
