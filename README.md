@@ -1,4 +1,4 @@
-# Hi, I'm Fabian Jünemann
+# Hi, I'm Fabian Juenemann
 
 I build competence-enhancing AI tools and work on independent open-science projects from Berlin.
 
