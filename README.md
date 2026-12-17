@@ -9,6 +9,7 @@ Agents can do the heavy lifting, but people set the goal, keep the method, and m
 
 | Repository | What it is |
 |---|---|
+| [scaled-thinking-plugin](https://github.com/fabian-juenemann/scaled-thinking-plugin) | Free, local-first AI toolkit (6 bilingual skills, 16 packs) that leaves you more capable, not more dependent. |
 | [open-research-loops](https://github.com/fabian-juenemann/open-research-loops) | Parallel, vendor-agnostic research loops for open science, autonomous or coached. |
 | [present-together](https://github.com/fabian-juenemann/present-together) | Co-design interactive presentations with AI, from core message to tested live activities. |
 
