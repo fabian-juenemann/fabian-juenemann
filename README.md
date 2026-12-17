@@ -1,44 +1,37 @@
-# Hi, I'm Fabian Juenemann
+# Fabian Juenemann
 
-I build competence-enhancing AI tools and work on independent open-science projects from Berlin.
-
-My guiding conviction is simple: AI should leave people more capable, not more dependent.
-Agents can do the heavy lifting, but people set the goal, keep the method, and make the call.
+I build AI tools that keep people in charge, and test that approach on independent open-science projects where every result stays checkable. Based in Berlin.
 
 ## Featured: *When Stars Grow Dark*
 
-An independent 3D science documentary screening 7.075 TB of ESA Gaia DR4 starlight (`46,337` curated dip candidates, `1,914` AI-screened stars + `1` known binary benchmark, `50` narrated stories), built on my own lightweight WebGL2 engine. Every entry is a candidate; independent verification is welcome.
+[![When Stars Grow Dark - interactive 3D ESA Gaia DR4 documentary](https://raw.githubusercontent.com/fabian-juenemann/when-stars-grow-dark/main/assets/og-preview.jpg)](https://fabian-juenemann.github.io/when-stars-grow-dark/)
 
-[![When Stars Grow Dark - interactive 3D ESA Gaia DR4 documentary](https://raw.githubusercontent.com/fabian-juenemann/when-stars-grow-dark/main/dist/assets/og-preview.jpg)](https://fabian-juenemann.github.io/when-stars-grow-dark/)
+An independent screening of 7.075 TB of ESA Gaia DR4 bulk epoch photometry turned into a live 3D browser documentary: 46,337 Gaia DR4 run-list stars screened through six fail-closed artefact tests, 1,914 AI-screened stars plus 1 known eclipsing-binary benchmark (1,915 walkable stars), and 50 narrated stories. Screened entries remain candidates, not established discoveries; independent verification is welcome.
 
-[Launch live 3D documentary](https://fabian-juenemann.github.io/when-stars-grow-dark/) · [Watch 7-minute video](https://www.youtube.com/watch?v=ux_3wsRlPhg) · [Source repo](https://github.com/fabian-juenemann/when-stars-grow-dark) · [Dataset release `v1.0.0`](https://github.com/fabian-juenemann/gaia-dr4-dip-candidates/releases/tag/v1.0.0)
+[Launch live 3D documentary](https://fabian-juenemann.github.io/when-stars-grow-dark/) · [Watch 7-minute video (YouTube)](https://www.youtube.com/watch?v=ux_3wsRlPhg) · [Source repo](https://github.com/fabian-juenemann/when-stars-grow-dark) · [Dataset release v1.0.0 (11 files, 1.04 GiB)](https://github.com/fabian-juenemann/gaia-dr4-dip-candidates/releases/tag/v1.0.0)
 
-## Projects
+*Code: Apache-2.0. Derived catalogue files and frozen weights: CC BY-NC 4.0. Gaia source data: ESA/Gaia/DPAC (CC BY-NC 3.0 IGO). Reserved Zenodo DOI: `10.5281/zenodo.25324447` (publication pending).*
 
-### Open science & 3D
+### Under the hood
 
-| Repository | What it is |
-|---|---|
-| [when-stars-grow-dark](https://github.com/fabian-juenemann/when-stars-grow-dark) | Interactive 3D science documentary exploring 46,337 ESA Gaia DR4 dimming-star candidates, 1,915 walkable real stars, and 50 narrated stories ([live demo](https://fabian-juenemann.github.io/when-stars-grow-dark/)). Code Apache-2.0; Gaia DR4 data CC BY-NC 4.0. |
-| [salt-engine](https://github.com/fabian-juenemann/salt-engine) | Lightweight WebGL2 3D toolkit (`saltkit-webgl`, `62.8 KB` gzipped core, Apache-2.0) built for integrated GPUs, Code Mode, and headless AI-agent verification. Powers *When Stars Grow Dark*. |
-| [gaia-dr4-dip-candidates](https://github.com/fabian-juenemann/gaia-dr4-dip-candidates) | Reproducible ESA Gaia DR4 screening pipeline, 6 fail-closed artefact tests, Detector v2.1 inference, and one-command verifier (Apache-2.0; `v1.0.0` dataset & frozen weights mirror in [release `v1.0.0`](https://github.com/fabian-juenemann/gaia-dr4-dip-candidates/releases/tag/v1.0.0), CC BY-NC 4.0; reserved Zenodo DOI `10.5281/zenodo.25324447`). |
+- **[gaia-dr4-dip-candidates](https://github.com/fabian-juenemann/gaia-dr4-dip-candidates)** - Reproducible Python screening pipeline behind the documentary: six fail-closed artefact tests, Detector v2.1 inference, and a one-command verifier (Apache-2.0 code; mirrors the 11 CC BY-NC 4.0 `v1.0.0` dataset and frozen-weight files).
+- **[salt-engine](https://github.com/fabian-juenemann/salt-engine)** - Custom lightweight WebGL2 3D toolkit (`saltkit-webgl`, 62.8 KB gzipped core, JavaScript, Apache-2.0) built for integrated GPUs, Code-Mode MCP, and headless AI-agent verification.
 
-### Competence-enhancing AI tools
+## AI tools (all Apache-2.0)
 
-| Repository | What it is |
-|---|---|
-| [scaled-thinking-plugin](https://github.com/fabian-juenemann/scaled-thinking-plugin) | Free, local-first AI toolkit (6 bilingual skills, 16 packs) that leaves you more capable, not more dependent. |
-| [open-research-loops](https://github.com/fabian-juenemann/open-research-loops) | Parallel, vendor-agnostic research loops for open science, autonomous or coached. |
-| [present-together](https://github.com/fabian-juenemann/present-together) | Co-design interactive presentations with AI, from core message to tested live activities. |
+Independent, local-first tools focused on verifiable results and human control (separate from the Gaia DR4 dataset above):
 
-## What competence-enhancing means
+- **[scaled-thinking-plugin](https://github.com/fabian-juenemann/scaled-thinking-plugin)** - Free, local-first AI toolkit (6 bilingual skills, 16 packs, JavaScript) built around verifiable outputs and named methods you can keep using without AI.
+- **[open-research-loops](https://github.com/fabian-juenemann/open-research-loops)** - Parallel, vendor-agnostic research loops for open science, autonomous or coached (Python).
+- **[present-together](https://github.com/fabian-juenemann/present-together)** - Co-design interactive presentations with AI, from core message to tested live activities (JavaScript).
+
+## How I build with AI
 
 - **You decide, not the model.** Goals, limits, and final verdicts stay with the person.
-- **Check, don't trust.** Results come with evidence, tests, or a second opinion so you can verify them.
-- **Keep what you learn.** Methods are named and reusable without AI; in a hurry, you can still say "just do it."
-- **Nothing hidden.** Unchecked claims stay marked as unchecked.
+- **Check, don't trust.** Results ship with evidence, tests, or a second opinion so you can verify them.
+- **Nothing hidden.** Unchecked claims stay marked as unchecked, and methods remain reusable without AI.
 
-For the full set of principles, see [how people stay in charge](docs/how-people-stay-in-charge.md).
+Full set of principles: [how people stay in charge](https://github.com/fabian-juenemann/fabian-juenemann/blob/main/docs/how-people-stay-in-charge.md).
 
 ## Contact
 
